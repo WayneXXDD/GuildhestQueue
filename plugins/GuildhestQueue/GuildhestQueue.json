@@ -19,7 +19,7 @@
   "TestingDalamudApiLevel": 15,
   "Changelog": "0.1.1.0: Add optional forward movement once per entry after Duty Start and character control are available. Adjustable ready delay and movement duration. Stop movement on timeout, combat, casting, manual cancellation, loop stop, completion or unload; do not take over existing auto-run.",
   "IsHide": false,
-  "LastUpdate": 1793503947,
+  "LastUpdate": 1796761434,
   "DownloadLinkInstall": "https://raw.githubusercontent.com/WayneXXDD/GuildhestQueue/plugin-repo/plugins/GuildhestQueue/latest.zip",
   "DownloadLinkUpdate": "https://raw.githubusercontent.com/WayneXXDD/GuildhestQueue/plugin-repo/plugins/GuildhestQueue/latest.zip",
   "DownloadLinkTesting": "https://raw.githubusercontent.com/WayneXXDD/GuildhestQueue/plugin-repo/plugins/GuildhestQueue/latest.zip"
